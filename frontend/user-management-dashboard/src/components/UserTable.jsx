@@ -2,7 +2,7 @@ import { Link } from "react-router-dom"
 
 
 
-function UserTable({users}){
+function UserTable({users,onDelete}){
       const departments = [
     "IT",
     "HR",
@@ -44,7 +44,7 @@ function UserTable({users}){
                 <Link to={`/edit/${user.id}`}>
                 <button>Edit</button>
                 </Link>
-                <button>Delete</button>
+                <button onClick={()=>onDelete(user.id)}>Delete</button>
             </td>
         </tr>
      )
